@@ -1,0 +1,338 @@
+{
+  "main": {
+    "id": "4b2205637d491ac4",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d6627659e507f17",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fe0f6096de2b6cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agonist 公式.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Agonist 公式"
+            }
+          },
+          {
+            "id": "f94c18fcfa02fcd9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Drug.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Drug"
+            }
+          },
+          {
+            "id": "1a1f5699e6de1bca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Drug.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Drug"
+            }
+          },
+          {
+            "id": "936e5118f6fe7339",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Diseases.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Diseases"
+            }
+          },
+          {
+            "id": "62c526af794556ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templates/Formula.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Formula"
+            }
+          },
+          {
+            "id": "2192517aa2c01bc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Infectious Disease/HIV.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "HIV"
+            }
+          },
+          {
+            "id": "9b961f2d8f8f5efb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Infectious Disease/HIV.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "HIV"
+            }
+          },
+          {
+            "id": "64c5a970ada00f69",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agonist 公式.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Agonist 公式"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "861f2aef3abb901d",
+    "type": "split",
+    "children": [
+      {
+        "id": "43fc7865ce0e0d61",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f8303bd78fb7a483",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "a24be52294168a83",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1dae6ddd672cadf0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0a4bb5c5df30c328",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad4e963ec5d06b0f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f85dd80700c907ed",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Agonist 公式.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "88ebf38116501667",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Agonist 公式.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "d253d2e969d771b8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "6a64a7d494419526",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "04250ea707a4a944",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Agonist 公式.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "random-note:开始漫游笔记": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
+    }
+  },
+  "active": "3fe0f6096de2b6cb",
+  "lastOpenFiles": [
+    "Drawing 2026-12-04 00.49.54.excalidraw.md",
+    "Pictures/HI-virion-structure_en.svg",
+    "Infectious Disease/Zidovudine.md",
+    "Infectious Disease/NRTI.md",
+    "Infectious Disease/NNRTI.md",
+    "Infectious Disease/Nevirapine.md",
+    "Infectious Disease/HIV.md",
+    "Agonist 公式.md",
+    "Templates/Formula.md",
+    "Aspirin.md",
+    "Lidocaine.md",
+    "Excalidraw/Drawing 2026-12-04 00.50.50.excalidraw.md",
+    "Excalidraw",
+    "Templates/Concept.md",
+    "Pictures",
+    "Templates/Diseases.md",
+    "Templates/Drug.md",
+    "Nervous System/Neuron/Action Potential.md",
+    "Nervous System/Neuron/Synapse.md",
+    "Templates/Mechanism.md",
+    "Pasted image 20261204001629.png",
+    "Templates/分类.md",
+    "Templates/Disease.md",
+    "Templates",
+    "Nervous System/Neuron",
+    "Local Anesthesia",
+    "Nervous System",
+    "Malaria",
+    "HIV.md",
+    "创建链接.md",
+    "欢迎.md",
+    "Infectious Disease/未命名.base",
+    "Infectious Disease/未命名.canvas",
+    "Infectious Disease"
+  ]
+}
