@@ -13,13 +13,223 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Agonist 公式.md",
+                "file": "Agonist 公式集.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Agonist 公式"
+              "title": "Agonist 公式集"
+            }
+          },
+          {
+            "id": "30eefc9206bdf55f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sulfonamides.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Sulfonamides"
+            }
+          },
+          {
+            "id": "d951e741ee1ba909",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pyrimethamine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Pyrimethamine"
+            }
+          },
+          {
+            "id": "eefb32fb141a02c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lidocaine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Lidocaine"
+            }
+          },
+          {
+            "id": "5ffb77e74aa26f79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Raltegravir.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Raltegravir"
+            }
+          },
+          {
+            "id": "1aeab27d72e0fc83",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Insulin.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Insulin"
+            }
+          },
+          {
+            "id": "d838d0991e9beed8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cholera.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Cholera"
+            }
+          },
+          {
+            "id": "c8f38c2b92dbdc55",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Acetylcholine ACh.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Acetylcholine ACh"
+            }
+          },
+          {
+            "id": "3e4e46bb4c5488d1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Neostigmine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Neostigmine"
+            }
+          },
+          {
+            "id": "b496c5ab31d1ff8d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "antihistamine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "antihistamine"
+            }
+          },
+          {
+            "id": "d1c1c4ff88613729",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cocaine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "cocaine"
+            }
+          },
+          {
+            "id": "bb2a90b92f8e97f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cisplatin.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "cisplatin"
+            }
+          },
+          {
+            "id": "26d3ec118be940f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "thalidomide.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "thalidomide"
+            }
+          },
+          {
+            "id": "3722eabe8523c7e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "amphetamine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "amphetamine"
+            }
+          },
+          {
+            "id": "4d84d638f925b7a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "prostaglandins.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "prostaglandins"
             }
           },
           {
@@ -127,7 +337,8 @@
               "title": "Agonist 公式"
             }
           }
-        ]
+        ],
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -267,7 +478,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Agonist 公式.md",
+                "file": "prostaglandins.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -298,39 +509,44 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "3fe0f6096de2b6cb",
+  "active": "4d84d638f925b7a5",
   "lastOpenFiles": [
+    "amphetamine.md",
+    "prostaglandins.md",
+    "thalidomide.md",
+    "cisplatin.md",
+    "cocaine.md",
+    "antihistamine.md",
+    "Neostigmine.md",
+    "Acetylcholine ACh.md",
+    "Cholera.md",
+    "Insulin.md",
+    "Raltegravir.md",
+    "未命名",
+    "Indinavir.md",
+    "Lidocaine.md",
     "Drawing 2026-12-04 00.49.54.excalidraw.md",
+    "Aspirin.md",
+    "Pyrimethamine.md",
+    "Sulfonamides.md",
+    "Agonist 公式集.md",
     "Pictures/HI-virion-structure_en.svg",
     "Infectious Disease/Zidovudine.md",
     "Infectious Disease/NRTI.md",
     "Infectious Disease/NNRTI.md",
     "Infectious Disease/Nevirapine.md",
     "Infectious Disease/HIV.md",
-    "Agonist 公式.md",
     "Templates/Formula.md",
-    "Aspirin.md",
-    "Lidocaine.md",
     "Excalidraw/Drawing 2026-12-04 00.50.50.excalidraw.md",
     "Excalidraw",
     "Templates/Concept.md",
     "Pictures",
-    "Templates/Diseases.md",
-    "Templates/Drug.md",
-    "Nervous System/Neuron/Action Potential.md",
-    "Nervous System/Neuron/Synapse.md",
-    "Templates/Mechanism.md",
     "Pasted image 20261204001629.png",
-    "Templates/分类.md",
-    "Templates/Disease.md",
     "Templates",
     "Nervous System/Neuron",
     "Local Anesthesia",
     "Nervous System",
     "Malaria",
-    "HIV.md",
-    "创建链接.md",
-    "欢迎.md",
     "Infectious Disease/未命名.base",
     "Infectious Disease/未命名.canvas",
     "Infectious Disease"
