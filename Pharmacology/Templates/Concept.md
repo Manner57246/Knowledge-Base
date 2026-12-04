@@ -18,5 +18,5 @@ tags:
 - **Normal Role（作用）**: 
 - **Dysregulated（失调）**:
 
-## Applications（干预靶点与应用场景）
+## Applications
 - 
