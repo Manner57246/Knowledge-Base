@@ -6,7 +6,7 @@
 tags:
   - concept
 ---
-## Definition（定义）
+#### Definition（定义）
 - 最低杀菌浓度（minimum bactericidal concentration，MBC）
 - 要求活菌数比起始值至少减少 99.9%。
 

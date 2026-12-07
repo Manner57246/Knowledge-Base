@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Insulin.md",
+                "file": "Infectious Disease/Parasitic/Quinine.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Insulin"
+              "title": "Quinine"
             }
           }
         ]
@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Insulin.md",
+                "file": "Infectious Disease/Parasitic/Quinine.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Insulin.md",
+                "file": "Infectious Disease/Parasitic/Quinine.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Insulin.md",
+                "file": "Infectious Disease/Parasitic/Quinine.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -177,7 +177,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Insulin.md"
+                "file": "Infectious Disease/Parasitic/Quinine.md"
               },
               "icon": "lucide-info",
               "title": "笔记属性"
@@ -207,20 +207,27 @@
   },
   "active": "e91c520890151428",
   "lastOpenFiles": [
-    "cisplatin.md",
-    "Cholera.md",
-    "Aspirin.md",
-    "Infectious Disease/Parasitic/Artesunate.svg",
-    "Infectious Disease/Parasitic/Quinine.md",
     "Infectious Disease/Parasitic/Malaria.md",
+    "Infectious Disease/Parasitic/Artesunate.svg",
     "Infectious Disease/Parasitic/Artesunate.md",
+    "Infectious Disease/Antiviral/Zidovudine.md",
+    "Infectious Disease/Antiviral/Reverse Transcriptase.md",
     "Infectious Disease/Antiviral/Raltegravir.md",
+    "Infectious Disease/Antiviral/Protease Inhibitor.md",
+    "Infectious Disease/Antiviral/NRTI.md",
+    "Infectious Disease/Antiviral/NNRTI.md",
+    "Infectious Disease/Antiviral/Nevirapine.md",
     "Infectious Disease/Antiviral/Integrase inhibitor.md",
     "Infectious Disease/Antiviral/Indinavir.md",
     "Infectious Disease/Antiviral/HIV Illustration.md",
     "Infectious Disease/Antiviral/HIV.md",
-    "Infectious Disease/Antiviral/Protease Inhibitor.md",
-    "Infectious Disease/Antiviral/Nevirapine.md",
+    "Infectious Disease/Antiviral/CD4.md",
+    "Alcaloid.md",
+    "Insulin.md",
+    "cisplatin.md",
+    "Cholera.md",
+    "Aspirin.md",
+    "Infectious Disease/Parasitic/Quinine.md",
     "药理总表.base",
     "thalidomide.md",
     "未命名.canvas",
@@ -228,17 +235,9 @@
     "Cardiovascular",
     "Infectious Disease/Antibiotics/MBC.md",
     "Infectious Disease/Antibiotics/MIC.md",
-    "Infectious Disease/Antiviral/NRTI.md",
     "General PK-PD/Agonist 公式集.md",
     "Templates/Drug.md",
-    "Infectious Disease/Antiviral/Zidovudine.md",
-    "Infectious Disease/Antiviral/Reverse Transcriptase.md",
-    "Infectious Disease/Antiviral/NNRTI.md",
-    "Nervous System/Acetylcholine ACh.md",
     "General PK-PD",
-    "未命名.md",
-    "Templates/Formula.md",
-    "Templates/Diseases.md",
     "Infectious Disease/Antibiotics",
     "Infectious Disease/Parasitic/Quinine.svg",
     "Pictures/HI-virion-structure_en.svg",

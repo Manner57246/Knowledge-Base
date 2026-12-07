@@ -6,19 +6,19 @@
 tags:
   - pharmacology
 ---
-## 通用名: Penicillin
-## 商品名: 
-## 中文名：青霉素
+#### 通用名: Penicillin
+#### 商品名: 
+#### 中文名：青霉素
 
-## Indication（疾病）
+#### Indication（疾病）
 - 
 
-## MoA（作用机制）
+#### MoA（作用机制）
 - 
 
-## Adverse Effects（副作用）
+#### Adverse Effects（副作用）
 - **Adverse Effects（副作用）**: 
 - **Contraindications（禁忌症）**: 
 
-## Clinical Pearl（临床要点）
+#### Clinical Pearl（临床要点）
 - 

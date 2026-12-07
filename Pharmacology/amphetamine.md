@@ -6,20 +6,20 @@
 tags:
   - pharmacology
 ---
-## 通用名: Amphetamine
-## 商品名: 
-## 中文名：安非他明
+#### 通用名: Amphetamine
+#### 商品名: 
+#### 中文名：安非他明
 
-## MoA（作用机制）
+#### MoA（作用机制）
 - [[CNS]] Stimulant
 - 
 
-## Indication（疾病）
+#### Indication（疾病）
 - [[ADHD]] 
 
-## Adverse Effects（副作用）
+#### Adverse Effects（副作用）
 - **Adverse Effects（副作用）**: 
 - **Contraindications（禁忌症）**: 
 
-## Clinical Pearl（临床要点）
+#### Clinical Pearl（临床要点）
 - 
