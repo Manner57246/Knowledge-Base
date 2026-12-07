@@ -15,5 +15,13 @@
       ],
       "key": "S"
     }
+  ],
+  "properties:open-local": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "2"
+    }
   ]
 }

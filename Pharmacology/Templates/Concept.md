@@ -6,17 +6,17 @@
 tags:
   - concept
 ---
-## Definition（定义）
+#### Definition（定义）
 - 
 
-## Mechanism（机理）
+#### Mechanism（机理）
 1. **Trigger（起始）**: 
 2. **Process（演变）**: 
 3. **Output（输出）**: 
 
-## Function（功能）
+#### Function（功能）
 - **Normal Role（作用）**: 
 - **Dysregulated（失调）**:
 
-## Applications
+#### Applications
 - 

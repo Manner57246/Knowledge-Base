@@ -7,7 +7,7 @@ tags:
   - formula
   - quantitative
 ---
-## Equation
+#### Equation
 $$y = \frac{a}{b}$$
 
 ## Variables

@@ -1,8 +1,8 @@
 ---
 学科: Pharmacology
 类型: Formula
-主分类:
-亚分类:
+主分类: General PK-PD
+亚分类: Receptor Pharmacodynamics
 tags:
   - formula
   - quantitative

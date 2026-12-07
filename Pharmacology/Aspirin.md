@@ -1,8 +1,8 @@
 ---
 学科: Pharmacology
 类型: Drug
-主分类:
-亚分类:
+主分类: Inflammation and Pain
+亚分类: NSAIDs
 tags:
   - pharmacology
 ---
