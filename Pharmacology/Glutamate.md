@@ -1,0 +1,1 @@
+![[L-Glutamate_Structural_Formulae.png|375]]
